@@ -29,9 +29,6 @@ import { signIn } from "next-auth/react";
 import { useSession } from "next-auth/react";
 import { useRouter } from "next/navigation";
 
-export const description =
-  "A login page with two columns. The first column has the login form with email and password. There's a Forgot your passwork link and a link to sign up if you do not have an account. The second column has a cover image."
-
 export default function SignInPage() {
   const [carousel, setCarousel] = useState<boolean>(false);
   const session = useSession();

@@ -101,7 +101,7 @@ const Dashboard = () => {
           <div className="flex max-w-[1024] text-center items-center justify-center">
             {segments ? (
               <p>{segments.map((segment, i) => {
-                  return <SummarySegment segment={segment} i={i}/>
+                  return <SummarySegment key={i} segment={segment} i={i}/>
               })}</p>
             ) : (
               <p>Loading...</p>
